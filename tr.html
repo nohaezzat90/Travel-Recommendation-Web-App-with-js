@@ -1,0 +1,88 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>TravelBloom</title> 
+  <link rel="stylesheet" href="NewFile.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"> 
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet"> 
+  <script src="javas.js"></script> 
+ </head> 
+ 
+ <body> 
+   <!-- NAVBAR --> 
+   <div class="navbar">
+    <div class="logo"> 
+    <i class="fa-solid fa-plane-departure" style="color:white;">TravelBloom</i> </div> 
+    <div class="nav-links">
+      <a onclick="showSection('home')">Home</a>
+      <a onclick="showSection('about')">About Us</a> 
+      <a onclick="showSection('contact')">Contact Us</a> 
+     </div> 
+     <div class="search-container"> 
+       <i class="fa-solid fa-magnifying-glass" style="color:#028090;"></i> 
+       <input type="text" placeholder="Enter a destination or keyword" id="searchInput"> 
+       <button onclick="search()">Search</button>
+       <button onclick="clearSearch()">Clear</button>
+     </div> 
+   </div>
+   
+   <div class="vertical-line"></div>
+   <div class="vertical-icons">
+     <i class="fa-brands fa-twitter" style="color:#FFFFFF;"></i>
+     <i class="fa-brands fa-facebook-f" style="color:#FFFFFF;"></i>
+  	 <i class="fa-brands fa-instagram" style="color:#FFFFFF;"></i>
+  	 <i class="fa-brands fa-youtube" style="color:#FFFFFF;"></i>
+   </div> 
+   
+   <!-- HOME --> 
+   <section id="home" class="active"> 
+      <h1>EXPLORE <br>DREAM <br>DESTINATION</h1> 
+      <p class="introduction"> It encourages exploration of unfamiliar<br>territories, embracing diverse cultures and<br>landscapes while pursuing the desired<br>destination that captivates the heart and<br>ignites a sense of wonder. </p> 
+      <button class="booknow" onclick="loadDestinations()">Book Now</button>
+      <div id="results-container" class="results-container"></div> 
+    </section> 
+    
+    <!-- ABOUT --> 
+   <section id="about"> 
+      <h2>ABOUT US</h2>
+      <p class="aboutus"> Welcome to Our Company! We are a team of passionate individuals dedicated to providing excellent services/products to our customers. Our mission is to<br><b>provide the best experience</b> for people traveling to different destination around the world.<br>Our values include integrity, innovation, customer satisfaction and team work. We believe in <b>putting our customer first</b> and <b>working together</b> to achieve<br>our goals.<br>Feel free to explore our website to learn more about what we offer! </p> 
+      <h3>OUR<br>TEAM</h3> 
+      <div class="aboutcard">
+         <label class="name">John Doe</label>
+         <p class="label">John is responsible for...</p> 
+         <button class="title">CEO</button> 
+      </div> 
+      <div class="aboutcard1"> 
+         <label class="name">Celina Thomas</label> 
+         <p class="label">Celina is responsible for...</p> 
+         <button class="title">Team Lead</button> 
+      </div> 
+      <div class="aboutcard2"> 
+         <label class="name">Mike Taysen</label>
+         <p class="label">Mike is responsible for...</p> 
+         <button class="title">Delivery Head</button>
+       </div> 
+    </section> 
+    
+    <!-- CONTACT --> 
+    <section id="contact"> 
+       <h1 class="contactus">Contact Us</h1> 
+       <p class="getintouch">Get in Touch...</p> 
+       <form id="contact-form" class="backgroundform"> 
+          <label>Name</label><br><br> 
+          <input type="text" id="name" placeholder="Your Name"><br><br>
+          <label>Email</label><br><br>
+          <input type="email" id="email" placeholder="Your Email"><br><br> 
+          <label>Message</label><br><br> 
+          <textarea id="message" class="message" placeholder="Write your message here..."></textarea> 
+          <button type="submit">Send</button> 
+        </form> 
+     </section>
+    
+      </body> 
+     
+     
+</html>
